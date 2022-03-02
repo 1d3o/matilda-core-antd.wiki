@@ -9,7 +9,7 @@ Il processo di installazione di Matilda Core rispetta l'installazione standard d
 ```ruby
 # /Gemfile
 gem 'react-rails'
-gem 'matilda_core', git: 'https://github.com/ideonetwork/matilda-core'
+gem 'matilda_core', git: 'https://github.com/1d3o/matilda-core-antd'
 ```
 
 2. Installare nel progetto la gemma **"react-rails"**
